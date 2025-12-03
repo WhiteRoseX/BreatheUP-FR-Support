@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Support BreatheUp</title>
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --text: #0f172a;
+        --muted: #6b7280;
+        --accent: #16a34a;
+        --accent-soft: #e8f7ee;
+        --danger: #b91c1c;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+          "Roboto", sans-serif;
+        background: radial-gradient(circle at top, #dcfce7 0, #f5f7fa 45%, #e0f2fe 100%);
+        color: var(--text);
+      }
+
+      main {
+        max-width: 880px;
+        margin: 32px auto 40px;
+        padding: 0 18px 32px;
+      }
+
+      @media (min-width: 768px) {
+        main {
+          margin-top: 52px;
+          padding: 0 8px 48px;
+        }
+      }
+
+      header.page-header {
+        padding-bottom: 20px;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.4);
+        margin-bottom: 28px;
+      }
+
+      .logo-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 10px;
+      }
+
+      .logo-circle {
+        width: 46px;
+        height: 46px;
+        border-radius: 999px;
+        background: radial-gradient(circle at 20% 0, #bbf7d0, #22c55e 45%, #15803d 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ecfdf5;
+        font-weight: 700;
+        font-size: 22px;
+        box-shadow: 0 10px 25px rgba(22, 163, 74, 0.45);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.9rem;
+        letter-spacing: 0.03em;
+      }
+
+      .intro {
+        margin: 0;
+        font-size: 0.98rem;
+        line-height: 1.7;
+        color: var(--muted);
+        max-width: 40rem;
+      }
+
+      .subtitle {
+        margin: 8px 0 0;
+        font-size: 0.9rem;
+        color: var(--accent);
+      }
+
+      section {
+        margin-top: 34px;
+      }
+
+      section:first-of-type {
+        margin-top: 0;
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 1.4rem;
+      }
+
+      h2 span.emoji {
+        margin-right: 6px;
+      }
+
+      h3 {
+        margin: 22px 0 8px;
+        font-size: 1.05rem;
+      }
+
+      p {
+        margin: 0 0 12px;
+        font-size: 0.97rem;
+        line-height: 1.75;
+      }
+
+      ul {
+        margin: 6px 0 14px 20px;
+        padding: 0;
+      }
+
+      li {
+        margin: 0 0 6px;
+        font-size: 0.95rem;
+        line-height: 1.7;
+      }
+
+      strong {
+        font-weight: 600;
+      }
+
+      .callout {
+        margin: 10px 0 16px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        background: var(--accent-soft);
+        border-left: 3px solid var(--accent);
+        font-size: 0.93rem;
+      }
+
+      .danger-note {
+        color: var(--danger);
+        font-weight: 500;
+      }
+
+      a {
+        color: #0f766e;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+
+      .meta {
+        margin-top: 18px;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .meta p {
+        margin-bottom: 4px;
+      }
+
+      footer.page-footer {
+        margin-top: 32px;
+        padding-top: 18px;
+        border-top: 1px solid rgba(148, 163, 184, 0.4);
+        font-size: 0.85rem;
+        color: var(--muted);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: space-between;
+      }
+
+      @media (max-width: 480px) {
+        footer.page-footer {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main aria-labelledby="page-title">
+      <header class="page-header">
+        <div class="logo-row">
+          <img src="./icone.png" alt="" style="width: 46px; height: 46px; border-radius: 20%;">
+          <div>
+            <h1 id="page-title">Support BreatheUp: FR</h1>
+            <p class="intro">
+              Cette page vous permet de nous contacter facilement si vous rencontrez
+              un problème avec l’application, votre abonnement ou votre compte. L’objectif
+              est de vous apporter une aide claire, dans une ambiance calme et bienveillante.
+            </p>
+           
+          </div>
+        </div>
+      </header>
+
+      <!-- FRANÇAIS -->
+      <section aria-labelledby="fr-title">
+        <h2 id="fr-title"><span class="emoji" aria-hidden="true">🇫🇷</span>Assistance en français</h2>
+
+        <p>
+          Si vous avez la moindre question concernant votre compte, votre abonnement,
+          un bug dans l’application ou un contenu qui vous met mal à l’aise, vous pouvez
+          nous contacter à tout moment.
+        </p>
+
+        <h3>📬 Comment nous contacter&nbsp;?</h3>
+
+        <p><strong>1. Par email</strong></p>
+        <p>
+          Vous pouvez écrire directement à notre équipe à l’adresse suivante :
+          <a href="mailto:breatheup.sup@gmail.com">breatheup.sup@gmail.com</a>.
+        </p>
+        <p>
+          Nous répondons généralement sous <strong>24 à 48 heures</strong> (hors week-end et jours fériés).
+        </p>
+
+        <p><strong>2. Depuis l’application</strong></p>
+        <p>
+          Ouvrez l’app BreatheUp, puis :
+        </p>
+        <ul>
+          <li>Allez dans l’onglet <strong>Profil</strong></li>
+          <li>Appuyez sur la section <strong>Support</strong></li>
+          <li>Suivez les instructions à l’écran pour nous envoyer votre message</li>
+        </ul>
+
+        <div class="callout">
+          <strong>Pour nous aider à vous répondre rapidement :</strong><br />
+          indiquez le modèle de votre iPhone, la version d’iOS, la version de l’app
+          BreatheUp, et joignez une capture d’écran du problème si possible.
+        </div>
+
+        <h3>❓ FAQ rapide</h3>
+
+        <p><strong>Problème de facturation ou d’abonnement</strong></p>
+        <p>
+          Écrivez-nous à
+          <a href="mailto:breatheup.sup@gmail.com">breatheup.sup@gmail.com</a>
+          en joignant, si possible, le reçu Apple lié à votre abonnement.
+        </p>
+
+        <p><strong>Contenu inadapté ou problème de sécurité</strong></p>
+        <p>
+          Arrêtez immédiatement l’utilisation de l’app et contactez-nous. Ces
+          demandes sont traitées en priorité
+          <span class="danger-note">(sécurité de l’utilisateur)</span>.
+        </p>
+
+        <p><strong>Bug technique dans l’application</strong></p>
+        <p>
+          Décrivez le plus précisément possible ce qu’il se passe :
+        </p>
+        <ul>
+          <li>sur quel écran vous étiez ;</li>
+          <li>ce que vous avez fait juste avant le bug ;</li>
+          <li>le message d’erreur affiché, s’il y en a un.</li>
+        </ul>
+
+        <div class="meta">
+          <p>⏱️ Temps de réponse moyen : 24–48h</p>
+          <p>🗣️ Langues de support : Français / Anglais</p>
+          <p>📱 Plateforme actuelle : iOS</p>
+        </div>
+      </section>
+
+      <!-- ENGLISH -->
+      <section aria-labelledby="en-title">
+        <h2 id="en-title"><span class="emoji" aria-hidden="true">🇬🇧</span>Support in English</h2>
+
+        <p>
+          If you experience any issue with the BreatheUp app, your subscription
+          or your data, our support team is here to help you.
+        </p>
+
+        <h3>📬 How to reach us?</h3>
+
+        <p><strong>1. By email</strong></p>
+        <p>
+          You can contact us at
+          <a href="mailto:breatheup.sup@gmail.com">breatheup.sup@gmail.com</a>.
+        </p>
+
+        <p><strong>2. From the app</strong></p>
+        <p>
+          Open BreatheUp and:
+        </p>
+        <ul>
+          <li>Go to the <strong>Profile</strong> tab</li>
+          <li>Tap on the <strong>Support</strong> section</li>
+          <li>Follow the instructions to send your message</li>
+        </ul>
+
+        <h3>🔒 Safety & content issues</h3>
+
+        <p>
+          For urgent matters related to safety or inappropriate content, please clearly
+          mention <span class="danger-note">“Safety issue”</span> in the email subject line
+          so we can prioritize your request.
+        </p>
+
+        <h3>🌱 Data & privacy</h3>
+
+        <p>
+          For any question about how your data is collected and used in BreatheUp,
+          please contact us at
+          <a href="mailto:breatheup.sup@gmail.com">breatheup.sup@gmail.com</a>.
+        </p>
+        <p>
+          You can request access, correction or deletion of your personal data at any time.
+        </p>
+      </section>
+
+      <footer class="page-footer">
+        <span>BreatheUp · Support officiel</span>
+        <span>
+          Dernière mise à jour :
+          <time datetime="2025-12-02">2 décembre 2025</time>
+        </span>
+      </footer>
+    </main>
+  </body>
+</html>
